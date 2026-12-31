@@ -17,9 +17,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/XinCiYR/CCursor/releases/download/v1.10.0/CCursor-clean.mp4"><img src="docs/media/demo.webp" width="704" alt="在托盘菜单中调整光圈大小、透明度和颜色"></a>
+  <a href="https://github.com/XinCiYR/CCursor/releases/download/v1.10.0/CCursor-clean.mp4"><img src="docs/media/demo-40s.webp" width="704" alt="从托盘开启光圈、调整外观，再用鼠标选取网页文字和复制代码"></a>
 </p>
-<p align="center"><a href="https://github.com/XinCiYR/CCursor/releases/download/v1.10.0/CCursor-clean.mp4">完整演示 · 40 秒 · 1080p MP4</a></p>
+<p align="center"><a href="https://github.com/XinCiYR/CCursor/releases/download/v1.10.0/CCursor-clean.mp4">下载演示 · 40 秒 · 1080p MP4</a></p>
 
 共享屏幕时，观众很容易跟丢鼠标。CCursor 把光圈中心对准箭头尖端。拖选文字时，箭头变成竖线，移到链接上又变成手形，光圈始终对准实际点击位置。
 
