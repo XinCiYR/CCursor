@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/XinCiYR/CCursor/releases/download/v1.10.0/CCursor-clean.mp4"><img src="docs/media/demo.gif" width="704" alt="Adjusting the size, transparency and color of the cursor halo from the system tray"></a>
+  <a href="https://github.com/XinCiYR/CCursor/releases/download/v1.10.0/CCursor-clean.mp4"><img src="docs/media/demo.webp" width="704" alt="Adjusting the size, transparency and color of the cursor halo from the system tray"></a>
 </p>
 <p align="center"><a href="https://github.com/XinCiYR/CCursor/releases/download/v1.10.0/CCursor-clean.mp4">Full demo · 40 seconds · 1080p MP4</a></p>
 

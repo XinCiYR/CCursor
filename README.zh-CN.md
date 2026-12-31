@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/XinCiYR/CCursor/releases/download/v1.10.0/CCursor-clean.mp4"><img src="docs/media/demo.gif" width="704" alt="在托盘菜单中调整光圈大小、透明度和颜色"></a>
+  <a href="https://github.com/XinCiYR/CCursor/releases/download/v1.10.0/CCursor-clean.mp4"><img src="docs/media/demo.webp" width="704" alt="在托盘菜单中调整光圈大小、透明度和颜色"></a>
 </p>
 <p align="center"><a href="https://github.com/XinCiYR/CCursor/releases/download/v1.10.0/CCursor-clean.mp4">完整演示 · 40 秒 · 1080p MP4</a></p>
 
