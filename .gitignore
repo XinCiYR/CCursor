@@ -1,0 +1,20 @@
+# Distribute the executable through GitHub Releases.
+/dist/
+*.exe
+*.pdb
+*.zip
+
+# Never publish local cursor images, settings or recovery data.
+*.ani
+*.cur
+*.bin
+Original.dat
+Original.copy
+Halo.txt
+style.txt
+
+# Local editor and OS files
+.vs/
+*.user
+Thumbs.db
+Desktop.ini
