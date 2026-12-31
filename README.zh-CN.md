@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/XinCiYR/CCursor/releases/download/v1.10.0/CCursor-clean.mp4"><img src="docs/media/demo-40s.webp" width="704" alt="从托盘开启光圈、调整外观，再用鼠标选取网页文字和复制代码"></a>
+  <a href="https://github.com/XinCiYR/CCursor/releases/download/v1.10.0/CCursor-clean.mp4"><img src="docs/media/full-demo.webp" width="704" alt="从托盘开启光圈、调整外观，再用鼠标选取网页文字和复制代码"></a>
 </p>
 <p align="center"><a href="https://github.com/XinCiYR/CCursor/releases/download/v1.10.0/CCursor-clean.mp4">下载演示 · 40 秒 · 1080p MP4</a></p>
 

@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/XinCiYR/CCursor/releases/download/v1.10.0/CCursor-clean.mp4"><img src="docs/media/demo-40s.webp" width="704" alt="Turning on the cursor halo, adjusting its appearance and using it to select text and copy code"></a>
+  <a href="https://github.com/XinCiYR/CCursor/releases/download/v1.10.0/CCursor-clean.mp4"><img src="docs/media/full-demo.webp" width="704" alt="Turning on the cursor halo, adjusting its appearance and using it to select text and copy code"></a>
 </p>
 <p align="center"><a href="https://github.com/XinCiYR/CCursor/releases/download/v1.10.0/CCursor-clean.mp4">Download demo · 40 seconds · 1080p MP4</a></p>
 
