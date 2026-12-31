@@ -7,6 +7,7 @@ using Microsoft.Win32;
 
 internal sealed class Appearance {
     internal readonly Color Ink,Accent,Track,Surface,Rule,Knob;
+    readonly Color glassTint;
     internal readonly bool Dark,Glass;
     const string Personalize=@"HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize";
     [StructLayout(LayoutKind.Sequential)]
@@ -54,6 +55,9 @@ internal sealed class Appearance {
             DwmExtendFrameIntoClientArea(hwnd,ref margins);
         }
         Surface=contrast?SystemColors.Window:Dark?Color.FromArgb(44,44,44):Color.FromArgb(249,249,249);
+        // DWM supplies the blur but leaves a bare Win32 popup gray. Tint the
+        // backdrop toward the shell flyout surface, including child windows.
+        glassTint=Color.FromArgb(220,Dark?Color.FromArgb(37,37,37):Color.White);
         Accent=contrast?SystemColors.Highlight:SystemAccent(Dark);
         Ink=contrast?SystemColors.WindowText:Dark?Color.FromArgb(245,245,245):Color.FromArgb(26,26,26);
         Track=contrast?Ink:Color.FromArgb(Dark?138:116,Ink);
@@ -78,7 +82,10 @@ internal sealed class Appearance {
             return;
         }
         using(var bitmap=new Bitmap(size.Width,size.Height,PixelFormat.Format32bppPArgb)){
-            using(var g=Graphics.FromImage(bitmap))draw(g);
+            using(var g=Graphics.FromImage(bitmap)){
+                g.Clear(glassTint);
+                draw(g);
+            }
             Header header=new Header{size=40,width=size.Width,height=-size.Height,planes=1,depth=32};
             var data=bitmap.LockBits(new Rectangle(Point.Empty,size),ImageLockMode.ReadOnly,bitmap.PixelFormat);
             try{

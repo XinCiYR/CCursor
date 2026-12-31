@@ -11,7 +11,7 @@ using Microsoft.Win32;
 
 [assembly: AssemblyTitle("CCursor")]
 [assembly: AssemblyProduct("CCursor")]
-[assembly: AssemblyVersion("1.10.0.0")]
+[assembly: AssemblyVersion("1.10.1.0")]
 
 internal static class App {
     internal static readonly string Title=Lang.Text("CCursor · 鼠标光圈","CCursor · Cursor halo");
